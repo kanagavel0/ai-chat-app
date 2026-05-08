@@ -1,0 +1,12 @@
+<ChatScreen>:
+    MDBoxLayout:
+        orientation: 'vertical'
+        MDTextField:
+            id: input_field
+            hint_text: "Type your message"
+        MDRaisedButton:
+            text: "Send"
+            on_release: root.send_message()
+        MDScrollView:
+            MDList:
+                id: chat_list
